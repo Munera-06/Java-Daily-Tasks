@@ -26,7 +26,7 @@ public class AdditionofTwoMatrices {
             }
         }
 
-        System.out.println("Addition of Two Matrices:");
+        System.out.println("Addition of Two Matrices: ");
 
         for (int i = 0; i < 2; i++) {
 
