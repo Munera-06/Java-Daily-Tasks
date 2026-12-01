@@ -19,6 +19,6 @@ public class CountWordsinaSentence {
             count = words.length;
         }
 
-        System.out.println("Total Words: " + count);
+        System.out.println("Total Words:" + count);
     }
 }
