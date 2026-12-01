@@ -28,7 +28,7 @@ public class SearchanElementinanArray {
             System.out.println("Element Found");
         } 
         else {
-            System.out.println("Element Not Found");
+            System.out.println("Element Not-Found");
         }
     }
 }
