@@ -27,7 +27,5 @@ public class InvertedLeftAlignedStar {
 			System.out.println();
 			star--;
 		}
-
 	}
-
 }
