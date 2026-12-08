@@ -1,5 +1,4 @@
 /*Question:
-
 Write a Java program to count the number of vowels and consonants in a string entered by the user. Ignore spaces and special characters while counting.*/
 
 package Package1;
