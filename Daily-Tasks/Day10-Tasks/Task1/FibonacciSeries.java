@@ -1,12 +1,8 @@
 package Package1;
 import java.util.Scanner;
-
 public class FibonacciSeries {
-
 	public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
-
         System.out.println("Enter Number of Terms:");
         int n = sc.nextInt();
 
