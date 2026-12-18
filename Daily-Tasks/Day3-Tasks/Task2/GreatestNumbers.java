@@ -1,7 +1,5 @@
 /*Question:
-
 Write a Java program to find the greatest among three integer numbers entered by the user using the Scanner class and if-else if-else statements.
-
 Get three numbers as input from the user and compare them using conditional and logical operators. Display which number (A, B, or C) is the greatest. If no single number is greater than the other two, display "Please Enter any Greatest Number".*/
 
 
