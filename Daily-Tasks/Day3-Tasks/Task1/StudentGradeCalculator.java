@@ -1,7 +1,5 @@
 /*Question:
-
 Write a Java program to calculate a student's grade based on the marks entered by the user using the Scanner class and if-else if-else statements.
-
 Get the student's mark as input (out of 100) and display the corresponding grade according to the following criteria:
 - 0–40: F Grade
 - 41–60: D Grade
