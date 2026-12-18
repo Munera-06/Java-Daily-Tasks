@@ -1,7 +1,5 @@
 /*Question:
-
 Write a Java program to calculate income tax based on the annual income entered by the user using the Scanner class and if-else if-else statements.
-
 Get the annual income from the user and calculate the tax according to the following income slabs:
 - Income up to ₹2,50,000: No tax
 - Income up to ₹5,00,000: 5% tax
