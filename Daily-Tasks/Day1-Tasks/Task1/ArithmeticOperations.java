@@ -1,6 +1,6 @@
 /* Question: Perform Arithmetic Operations in Java
 Write a Java program to declare two integer variables a = 30 and b = 5, and perform the following arithmetic operations:
-	
+
 Addition
 
 Subtraction
